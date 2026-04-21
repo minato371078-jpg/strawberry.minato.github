@@ -1,0 +1,698 @@
+@charset "UTF-8";
+
+/* 共通部分
+------------------------------- */
+html {
+  font-size: 100%;
+}
+body {
+  font-family: "M PLUS Rounded 1c", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+a {
+  text-decoration: none;
+}
+img {
+  max-width: 100%;
+}
+.wrapper {
+  max-width: 1120px;
+  margin: auto;
+  padding: 0 1.5rem;
+}
+/* レイアウト */
+.align-center {
+  text-align: center;
+}
+/* 見出し */
+.font-english {
+  font-family: "M PLUS Rounded 1c", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+.page-title,
+.heading-large,
+.heading-medium {
+  font-size: 3rem;
+  text-align: center;
+}
+.page-title {
+  margin-top: 2rem;
+  line-height: 1.4;
+}
+
+.page-title.font-english {
+  color: #ffffff;
+  text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.6);
+}
+
+.heading-large {
+  margin-bottom: 1rem;
+}
+/* ボタン */
+.btn {
+  display: inline-block;
+  font-size: 1.5rem;
+  background-color: rgb(243, 115, 136);
+  color: #fff;
+  border-radius: 8px;
+  padding: 0.75rem 1.5rem;
+  transition: 0.5s;
+}
+
+.btn:hover {
+  /* background-color: #0090aa; */
+  scale: 1.2;
+}
+
+.btn:hover {
+  background-color: #d24eea;
+}
+
+/* iframe */
+iframe {
+  width: 100%;
+}
+
+/* ヘッダー
+------------------------------- */
+.page-header {
+  padding-top: 0.5rem;
+}
+.logo {
+  width: 210px;
+}
+.main-nav {
+  display: flex;
+  justify-content: center;
+  gap: 2.5rem;
+  font-size: 1.5rem;
+  list-style: none;
+}
+.main-nav a {
+  color: #ffffff;
+  text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.6);
+}
+
+.main-nav a:hover {
+  color: #d24eea;
+}
+/* ヘッダーカバー画像
+------------------------------- */
+.cover {
+  background-size: cover;
+  background-position: center bottom;
+  height: 800px;
+}
+.cover-home {
+  background-image: url("../images/ritae-strawberries-823782_1920.png");
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 400px;
+}
+.sub-cover {
+  background-size: cover;
+  background-position: center bottom;
+  height: 528px;
+  margin-bottom: 4rem;
+}
+/* HOME
+------------------------------- */
+.cover {
+  background-image: url("../images/ritae-strawberries-823782_1920.png");
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 400px;
+}
+.about {
+  max-width: 736px;
+  padding: 0 1.5rem;
+  margin: 3rem auto 0;
+}
+.about p {
+  margin-bottom: 3rem;
+}
+/* NEWS
+------------------------------- */
+.cover-news {
+  background-image: url("../images/ritae-strawberries-823782_1920.png");
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 400px;
+}
+
+/* 記事部分 */
+.post {
+  margin-bottom: 3rem;
+}
+.post-title {
+  font-weight: normal;
+  margin-bottom: 1.25rem;
+}
+
+.post-info {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+.post-cat {
+  display: flex;
+  gap: 0.5rem;
+  list-style: none;
+}
+.post-cat a {
+  color: #432;
+  background-color: #faf7f0;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  padding: 0.5rem 0.75rem;
+}
+.post-cat a:hover {
+  background-color: #c9c2bc;
+}
+.post-date {
+  font-size: 0.875rem;
+}
+.post-thumbnail {
+  border-radius: 16px;
+  margin-bottom: 1.5rem;
+}
+.post p {
+  margin-bottom: 1.5rem;
+  line-height: 2;
+}
+
+/* サイドバー */
+.side-menu {
+  list-style: none;
+  text-align: center;
+  margin-bottom: 4rem;
+}
+.side-menu li {
+  border-bottom: 1px solid #c9c2bc;
+}
+.side-menu a {
+  color: #432;
+  display: block;
+  padding: 1rem;
+}
+.side-menu a:hover {
+  color: #0bd;
+}
+.cover-menu {
+  background-image: url("../images/27430110.png");
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 400px;
+}
+
+/* CONTACT
+------------------------------- */
+.cover-contact {
+  background-image: url("../images/ritae-strawberries-823782_1920.png");
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 400px;
+}
+
+/* 店舗情報 */
+.location {
+  margin-bottom: 3.5rem;
+}
+.location-info {
+  margin-bottom: 2rem;
+}
+.location-info .info {
+  padding: 0;
+}
+
+/* お問い合わせ */
+.email {
+  max-width: 916px;
+  background-color: #faf7f0;
+  border-radius: 48px;
+  padding: 1.5rem 2.5rem 2.5rem;
+  margin: 0 auto 2rem;
+}
+.email p {
+  margin: 1rem 0 2rem;
+}
+
+/* SNS */
+.sns-item {
+  margin-bottom: 2rem;
+}
+.sns-item .heading-medium {
+  margin-bottom: 0.5rem;
+}
+
+.sns-youtube {
+  aspect-ratio: 16/9;
+}
+.sns-youtube iframe {
+  height: 100%;
+}
+
+/* フッター
+------------------------------- */
+.page-footer {
+  background-image: url(../images/footer-s.webp);
+  background-size: cover;
+  background-position: center;
+  padding-top: 12rem;
+}
+.info {
+  width: 100%;
+  max-width: 544px;
+  margin: auto;
+  padding: 0 1.5rem;
+  border-spacing: 0;
+}
+.info th,
+.info td {
+  border-bottom: 1px solid #c9c2bc;
+}
+.info th {
+  text-align: left;
+  font-weight: normal;
+  padding: 1rem;
+}
+.info td {
+  padding: 1rem 0;
+}
+.copyright {
+  background-color: rgb(240, 65, 94);
+  text-align: center;
+  padding: 2rem 0;
+  margin-top: 6rem;
+  color: #fff;
+}
+.ad {
+  display: none;
+}
+.grid {
+  display: grid;
+  gap: 2rem 1.5rem;
+  grid-template-columns: repeat(2, 1fr);
+  text-align: center;
+}
+.item img {
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border-radius: 16px;
+}
+.item p {
+  font-size: 0.875rem;
+}
+
+/*ここから下は デスクトップ版（上はスマホ版）
+------------------------------- */
+@media (min-width: 800px) {
+  /* 見出し */
+  .page-title {
+    font-size: 4rem;
+  }
+  .heading-large {
+    font-size: 3rem;
+  }
+  .post-title {
+    font-size: 2rem;
+  }
+
+  /* ヘッダー */
+  .page-header {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 1.5rem;
+  }
+
+  .main-nav {
+    font-size: 2rem;
+  }
+  .cover {
+    background-image: url("../images/ritae-strawberries-823782_1920.png");
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 1000px;
+  }
+
+  /* ホームだけ大きく＋ふわっと */
+  .cover-home-big {
+    background-image: url("../images/ritae-strawberries-823782_1920.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* ← ふわっとの正体 */
+    height: 850px; /* 好きな高さに調整 */
+  }
+
+  .about {
+    margin: 5rem auto 0;
+  }
+  /* NEWS */
+  .cover-news {
+    background-image: url(../images/ritae-strawberries-823782_1920.png);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 400px;
+  }
+  .news-contents {
+    display: flex;
+    justify-content: space-between;
+  }
+  .post {
+    width: 60%;
+    order: 2;
+  }
+  .sidebar {
+    width: 22%;
+    order: 3;
+  }
+  .ad {
+    order: 1;
+    display: block;
+  }
+
+  .sidebar .heading-medium {
+    line-height: 1;
+    margin-bottom: 1rem;
+  }
+
+  /* PRICE */
+  .cover-home {
+    background-image: url("../images/ritae-strawberries-823782_1920.png");
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 400px;
+  }
+
+  .price-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2em 0;
+    font-size: 1rem;
+  }
+  .price-table th,
+  .price-table td {
+    border: 1px solid #ddd;
+    padding: 0.8em;
+    text-align: center;
+    color: #333;
+  }
+  .price-table thead {
+    background-color: #f0f0f0;
+  }
+  .price-table th[scope="row"] {
+    text-align: left;
+    background-color: #fafafa;
+    font-weight: 500;
+  }
+  .reservation-note {
+    background: #fef6f7;
+    border-left: 4px solid #e12e5f;
+    padding: 1em;
+    margin-top: 2em;
+    font-size: 0.95rem;
+    color: #333;
+  }
+  @media screen and (max-width: 600px) {
+    .price-table th,
+    .price-table td {
+      padding: 0.6em;
+      font-size: 0.9rem;
+    }
+  }
+
+  /* CONTACT */
+  .cover-contact {
+    background-image: url(../images/ritae-strawberries-823782_1920.png);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 400px;
+  }
+
+  .location {
+    display: flex;
+    gap: 2rem;
+  }
+  .location-info {
+    width: 32%;
+  }
+  .location-info .info th {
+    padding-left: 2rem;
+  }
+  .location-map {
+    width: 64%;
+    margin: 10px;
+  }
+  .location {
+    margin: 80px 0;
+  }
+
+  .email {
+    margin-bottom: 4rem;
+  }
+  @media (min-width: 800px) {
+    .sns-youtube iframe {
+      width: 70%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      margin: 0 auto;
+      display: block;
+    }
+  }
+
+  .sns-item {
+    flex: 1;
+  }
+
+  /* Q と A の間に余白を追加 */
+  .smb-faq__item__answer {
+    margin-top: 15px; /* 好きな値に調整 */
+  }
+
+  /* Q と質問文を横並びにする */
+  .smb-faq__item__question {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: flex-start !important;
+    gap: 10px !important;
+  }
+
+  /* A と回答文を横並びにする */
+  .smb-faq__item__answer {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: flex-start !important;
+    gap: 10px !important;
+  }
+
+  /* Q / A ラベルの幅を固定 */
+  .smb-faq__item__question__label,
+  .smb-faq__item__answer__label {
+    font-weight: bold;
+    min-width: 20px;
+  }
+
+  /* 本文を広げる */
+  .smb-faq__item__question__body,
+  .smb-faq__item__answer__body {
+    flex: 1;
+  }
+  .smb-faq__item {
+    margin-left: 20px; /* 数字を調整して好みの位置に */
+  }
+
+  /* Q&A の1セットをカード風にする */
+  .smb-faq__item {
+    padding: 16px 0;
+    border-bottom: 0.5px solid rgba(0, 0, 0, 0.15); /* 下線 */
+    margin-bottom: 16px; /* 下の余白 */
+  }
+
+  /* Q と A の横並びは維持 */
+  .smb-faq__item__question,
+  .smb-faq__item__answer {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: flex-start !important;
+    gap: 10px !important;
+  }
+
+  /* Q / A ラベル */
+  .smb-faq__item__question__label,
+  .smb-faq__item__answer__label {
+    font-weight: bold;
+    min-width: 20px;
+  }
+
+  /* 本文を広げる */
+  .smb-faq__item__question__body,
+  .smb-faq__item__answer__body {
+    flex: 1;
+  }
+  /* FAQ の最後の項目だけ下に余白を追加 */
+  .smb-faq__item:last-of-type {
+    margin-bottom: 20px; /* 好きな値に調整してOK */
+  }
+
+  /* RESERVE */
+  .cover-contact {
+    background-image: url(../images/ritae-strawberries-823782_1920.png);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 400px;
+  }
+  /* 番号カウンターを初期化 */
+  .smb-step__body {
+    counter-reset: step-num;
+  }
+
+  /* 各ステップに番号を付ける */
+  .smb-step__item__title span::before {
+    counter-increment: step-num;
+    content: "（" counter(step-num) "） ";
+    font-weight: 700;
+    margin-right: 4px;
+  }
+
+  /* フッター */
+  .page-footer {
+    background-image: url(../images/footer-l.webp);
+    padding-top: 12rem;
+  }
+  .info th {
+    padding-left: 2.5rem;
+  }
+}
+@media (max-width: 799px) {
+  html {
+    font-size: 87.5%;
+  }
+
+  .page-title {
+    font-size: 2rem;
+  }
+
+  .heading-large {
+    font-size: 1.8rem;
+  }
+
+  .heading-medium {
+    font-size: 1.5rem;
+  }
+
+  .main-nav {
+    font-size: 1.2rem;
+  }
+
+  .cover,
+  .cover-home,
+  .cover-home-big {
+    height: 300px;
+    background-attachment: scroll;
+  }
+
+  .location {
+    display: block;
+  }
+
+  .location-info,
+  .location-map {
+    width: 100%;
+  }
+
+  .smb-faq__item__question,
+  .smb-faq__item__answer {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .smb-faq__item {
+    margin-left: 0;
+    padding: 12px 0;
+  }
+  @media (max-width: 799px) {
+    .cover,
+    .cover-home,
+    .cover-home-big,
+    .cover-news,
+    .cover-contact,
+    .cover-menu {
+      height: 300px; /* ← 好きな高さに統一できる */
+      background-size: cover;
+      background-position: center;
+      background-attachment: scroll; /* スマホは fixed が効かない */
+    }
+  }
+  @media (max-width: 799px) {
+    .smb-faq__item__question,
+    .smb-faq__item__answer {
+      flex-direction: column !important;
+      align-items: flex-start !important;
+      gap: 4px !important;
+    }
+
+    .smb-faq__item__question__label,
+    .smb-faq__item__answer__label {
+      min-width: auto;
+    }
+
+    .smb-faq__item {
+      margin-left: 0;
+      padding: 12px 0;
+    }
+  }
+  @media (max-width: 799px) {
+    .page-title {
+      font-size: 2rem;
+      margin-top: 1.5rem;
+    }
+
+    .heading-large {
+      font-size: 1.8rem;
+    }
+
+    .heading-medium {
+      font-size: 1.5rem;
+    }
+  }
+  @media (max-width: 799px) {
+    .smb-faq__item {
+      border-bottom: 0.5px solid rgba(0, 0, 0, 0.15);
+      padding: 12px 0;
+      margin-bottom: 12px;
+    }
+  }
+
+  @media (max-width: 799px) {
+    .logo {
+      width: 140px; /* 今より小さくする */
+    }
+  }
+  /* Q と質問文を横並びにする */
+  .smb-faq__item__question {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: flex-start !important;
+    gap: 10px !important;
+  }
+
+  /* A と回答文を横並びにする */
+  .smb-faq__item__answer {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: flex-start !important;
+    gap: 10px !important;
+  }
+}
